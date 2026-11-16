@@ -5,6 +5,7 @@ results_validation/
 __pycache__/
 *.py[cod]
 *.mp4
+!results/Scene02/tracking.mp4
 *.npy
 **/metric_depth_*/
 !results/**/reference.npz
