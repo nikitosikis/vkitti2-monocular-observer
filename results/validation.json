@@ -1,0 +1,12 @@
+{
+  "scenes": [
+    "Scene02",
+    "Scene18",
+    "Scene20"
+  ],
+  "independently_checked_metric_rows": 234,
+  "same_inputs_across_methods": true,
+  "same_outputs_before_gap": true,
+  "correct_gap_frame_counts": true,
+  "reference_z_is_raster_centimeters": true
+}

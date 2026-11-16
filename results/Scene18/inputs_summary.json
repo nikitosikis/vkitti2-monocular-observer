@@ -1,0 +1,87 @@
+{
+  "scene": "Scene18",
+  "camera": 0,
+  "track_id": 1,
+  "start_frame": 56,
+  "end_frame": 136,
+  "annotated_target_frames": 81,
+  "target_range_m": [
+    5.41,
+    47.64
+  ],
+  "validation": {
+    "center_error_m": 8.916819098868832e-05,
+    "rotation_error_fro": 0.08767248648851625,
+    "orthogonality_max": 2.5675003012537445e-07,
+    "target_raster_mae_m": 0.007211088581180941,
+    "static_raster_mae_m": 0.05903547540192981,
+    "annotated_support_frames": 80,
+    "median_target_speed_m_s": 4.945648240824447,
+    "windows_examined": 1,
+    "initial_velocity": "backward"
+  },
+  "input_prepare": {
+    "seconds": 0.44931150000775233,
+    "initial_rss_mib": 122.87109375,
+    "peak_rss_mib": 243.44921875,
+    "rss_interval_s": 0.005
+  },
+  "rgb_pipeline": {
+    "seconds": 0.47389969998039305,
+    "initial_rss_mib": 112.0703125,
+    "peak_rss_mib": 117.19140625,
+    "rss_interval_s": 0.005
+  },
+  "lk_seconds": 0.1883933999342844,
+  "lk_mean_per_frame_ms": 2.354917499178555,
+  "tracks": [
+    {
+      "point": 0,
+      "frames": 81,
+      "jointly_visible_frames": 81,
+      "reacquisitions": 1,
+      "mae_px": 28.815835982164195,
+      "max_px": 81.97135877265004
+    },
+    {
+      "point": 1,
+      "frames": 77,
+      "jointly_visible_frames": 76,
+      "reacquisitions": 1,
+      "mae_px": 14.81095766591902,
+      "max_px": 21.46481702891033
+    },
+    {
+      "point": 2,
+      "frames": 38,
+      "jointly_visible_frames": 34,
+      "reacquisitions": 1,
+      "mae_px": 1.409433827338472,
+      "max_px": 4.448770398591303
+    },
+    {
+      "point": 3,
+      "frames": 33,
+      "jointly_visible_frames": 31,
+      "reacquisitions": 1,
+      "mae_px": 6.048623702697034,
+      "max_px": 19.916318821405774
+    },
+    {
+      "point": 4,
+      "frames": 22,
+      "jointly_visible_frames": 21,
+      "reacquisitions": 0,
+      "mae_px": 0.22453660130682424,
+      "max_px": 0.3531819831711139
+    }
+  ],
+  "tracked_target_on_instance_frames": 81,
+  "runtime": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "python": "3.12.10",
+    "numpy": "2.2.6",
+    "opencv": "4.13.0"
+  }
+}

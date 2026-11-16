@@ -1,0 +1,11 @@
+data/
+results_validation/
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+*.mp4
+*.npy
+**/metric_depth_*/
+!results/**/reference.npz
+!results/**/measurements.npz
