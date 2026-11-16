@@ -59,3 +59,7 @@
 Собственно трекинг занимал в среднем 2,12–2,60 мс на обработанный кадр. Пик процесса трекера измерялся после этапа подготовки разметки, поэтому в RSS входят уже загруженные библиотеки и сохранённое ими рабочее состояние. Загрузка данных, видео и построение графиков измеряются отдельно от наблюдателя. [Профиль пилота](results/Scene02/inputs_summary.json)
 
 Графики в каждом случае показывают независимые запуски с разметкой и RGB. [Scene02, разметка](results/Scene02/depth_annotated.png) · [Scene02, RGB](results/Scene02/depth_rgb.png) · [Scene18, разметка](results/Scene18/depth_annotated.png) · [Scene18, RGB](results/Scene18/depth_rgb.png) · [Scene20, разметка](results/Scene20/depth_annotated.png) · [Scene20, RGB](results/Scene20/depth_rgb.png)
+
+## Проверка запуска нейросети
+
+Depth Anything V2 Metric Outdoor Small обработала все 81 кадр `Scene02` на NVIDIA GeForce RTX 3070 Ti. Среднее время на кадр с подготовкой тензора и пересчётом карты до размера кадра составило 143,3 мс. Пик выделенной PyTorch CUDA-памяти — 458,2 МиБ. На 79 кадрах с проверенным эталоном получены MAE 3,73 м и RMSE 4,82 м. Модель обучалась на Virtual KITTI 2, поэтому эти числа описывают запуск и пригодность вывода в метрах. [Метрики GPU](results/Scene02/gpu_metrics.json)
