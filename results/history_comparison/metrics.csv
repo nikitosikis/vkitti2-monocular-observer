@@ -1,0 +1,157 @@
+scene,coordinates,method,gap_s,phase,frames,reference_frames,estimates,answer_fraction,all_frame_answer_fraction,mae_m,rmse_m,max_abs_error_m,observer_seconds,observer_fps,base_rss_mib,peak_rss_mib,return_first_answer_s,return_first_measurement_s,failures
+Scene02,annotated,История с RISE,0,all,81,79,0,0.0,0.0,,,,0.3054116999846883,265.21577268998175,32.1875,34.35546875,,,no_identified_history:50; no_scale:29
+Scene02,annotated,История с прямыми координатами,0,all,81,79,34,0.43037974683544306,0.41975308641975306,0.348498222129124,0.3664014061674106,0.7065660525448934,0.03664780000690371,2210.228171533932,32.32421875,34.3984375,,,no_scale:29; no_identified_history:16
+Scene02,annotated,История с RISE,0.5,all,81,79,0,0.0,0.0,,,,0.30211599997710437,268.1089383089228,32.234375,34.3046875,,,no_scale:37; no_identified_history:37; no_metric_initialization:5
+Scene02,annotated,История с RISE,0.5,before,35,33,0,0.0,0.0,,,,,,,,,,no_scale:27; no_identified_history:6
+Scene02,annotated,История с RISE,0.5,gap,5,5,0,0.0,0.0,,,,,,,,,,no_metric_initialization:5
+Scene02,annotated,История с RISE,0.5,return,41,41,0,0.0,0.0,,,,,,,,,,no_identified_history:31; no_scale:10
+Scene02,annotated,История с прямыми координатами,0.5,all,81,79,21,0.26582278481012656,0.25925925925925924,0.2519316758860739,0.261534106906039,0.3610283721835934,0.025248299993108958,3208.136786322541,32.453125,34.25390625,,,no_scale:37; no_identified_history:16; no_metric_initialization:5
+Scene02,annotated,История с прямыми координатами,0.5,before,35,33,0,0.0,0.0,,,,,,,,,,no_scale:27; no_identified_history:6
+Scene02,annotated,История с прямыми координатами,0.5,gap,5,5,0,0.0,0.0,,,,,,,,,,no_metric_initialization:5
+Scene02,annotated,История с прямыми координатами,0.5,return,41,41,21,0.5121951219512195,0.5121951219512195,0.2519316758860739,0.261534106906039,0.3610283721835934,,,,,2.0,2.0,no_scale:10; no_identified_history:10
+Scene02,annotated,История с RISE,1.0,all,81,79,0,0.0,0.0,,,,0.2814881000085734,287.7563918244961,32.26953125,34.1484375,,,no_scale:37; no_identified_history:32; no_metric_initialization:10
+Scene02,annotated,История с RISE,1.0,before,35,33,0,0.0,0.0,,,,,,,,,,no_scale:27; no_identified_history:6
+Scene02,annotated,История с RISE,1.0,gap,10,10,0,0.0,0.0,,,,,,,,,,no_metric_initialization:10
+Scene02,annotated,История с RISE,1.0,return,36,36,0,0.0,0.0,,,,,,,,,,no_identified_history:26; no_scale:10
+Scene02,annotated,История с прямыми координатами,1.0,all,81,79,15,0.189873417721519,0.18518518518518517,0.3055186317447358,0.3099197469163205,0.3621748908074274,0.020218999998178333,4006.1328457044283,32.625,34.4140625,,,no_scale:37; no_identified_history:17; no_metric_initialization:10
+Scene02,annotated,История с прямыми координатами,1.0,before,35,33,0,0.0,0.0,,,,,,,,,,no_scale:27; no_identified_history:6
+Scene02,annotated,История с прямыми координатами,1.0,gap,10,10,0,0.0,0.0,,,,,,,,,,no_metric_initialization:10
+Scene02,annotated,История с прямыми координатами,1.0,return,36,36,15,0.4166666666666667,0.4166666666666667,0.3055186317447358,0.3099197469163205,0.3621748908074274,,,,,2.1,2.1,no_identified_history:11; no_scale:10
+Scene02,annotated,История с RISE,2.0,all,81,79,0,0.0,0.0,,,,0.2708336000214331,299.0766285778052,32.30078125,34.14453125,,,no_scale:37; no_identified_history:22; no_metric_initialization:20
+Scene02,annotated,История с RISE,2.0,before,35,33,0,0.0,0.0,,,,,,,,,,no_scale:27; no_identified_history:6
+Scene02,annotated,История с RISE,2.0,gap,20,20,0,0.0,0.0,,,,,,,,,,no_metric_initialization:20
+Scene02,annotated,История с RISE,2.0,return,26,26,0,0.0,0.0,,,,,,,,,,no_identified_history:16; no_scale:10
+Scene02,annotated,История с прямыми координатами,2.0,all,81,79,0,0.0,0.0,,,,0.01260249997721985,6427.29618301248,32.05078125,34.01953125,,,no_scale:37; no_identified_history:22; no_metric_initialization:20
+Scene02,annotated,История с прямыми координатами,2.0,before,35,33,0,0.0,0.0,,,,,,,,,,no_scale:27; no_identified_history:6
+Scene02,annotated,История с прямыми координатами,2.0,gap,20,20,0,0.0,0.0,,,,,,,,,,no_metric_initialization:20
+Scene02,annotated,История с прямыми координатами,2.0,return,26,26,0,0.0,0.0,,,,,,,,,,no_identified_history:16; no_scale:10
+Scene02,rgb,История с RISE,0,all,81,79,0,0.0,0.0,,,,0.2882341999793425,281.02147491798405,32.0546875,34.22265625,,,no_scale:39; no_identified_history:38; target_point_missing:2
+Scene02,rgb,История с прямыми координатами,0,all,81,79,10,0.12658227848101267,0.12345679012345678,0.8439478387385272,0.878257523988281,1.2915836656416388,0.022492000018246472,3601.2804523514733,32.0625,34.0859375,,,no_scale:39; no_identified_history:28; target_point_missing:2
+Scene02,rgb,История с RISE,0.5,all,81,79,0,0.0,0.0,,,,0.2792135999770835,290.10048223527826,32.0546875,34.1328125,,,no_scale:37; no_identified_history:37; no_metric_initialization:3; target_point_missing:2
+Scene02,rgb,История с RISE,0.5,before,35,33,0,0.0,0.0,,,,,,,,,,no_scale:27; no_identified_history:6
+Scene02,rgb,История с RISE,0.5,gap,5,5,0,0.0,0.0,,,,,,,,,,no_metric_initialization:3; target_point_missing:2
+Scene02,rgb,История с RISE,0.5,return,41,41,0,0.0,0.0,,,,,,,,,,no_identified_history:31; no_scale:10
+Scene02,rgb,История с прямыми координатами,0.5,all,81,79,10,0.12658227848101267,0.12345679012345678,0.8439478387385272,0.878257523988281,1.2915836656416388,0.023806000011973083,3402.5035688171697,32.125,34.1484375,,,no_scale:37; no_identified_history:27; no_metric_initialization:3; target_point_missing:2
+Scene02,rgb,История с прямыми координатами,0.5,before,35,33,0,0.0,0.0,,,,,,,,,,no_scale:27; no_identified_history:6
+Scene02,rgb,История с прямыми координатами,0.5,gap,5,5,0,0.0,0.0,,,,,,,,,,no_metric_initialization:3; target_point_missing:2
+Scene02,rgb,История с прямыми координатами,0.5,return,41,41,10,0.24390243902439024,0.24390243902439024,0.8439478387385272,0.878257523988281,1.2915836656416388,,,,,3.1,3.1,no_identified_history:21; no_scale:10
+Scene02,rgb,История с RISE,1.0,all,81,79,0,0.0,0.0,,,,0.2785159000195563,290.8272023044735,32.23828125,34.14453125,,,no_scale:37; no_identified_history:32; no_metric_initialization:8; target_point_missing:2
+Scene02,rgb,История с RISE,1.0,before,35,33,0,0.0,0.0,,,,,,,,,,no_scale:27; no_identified_history:6
+Scene02,rgb,История с RISE,1.0,gap,10,10,0,0.0,0.0,,,,,,,,,,no_metric_initialization:8; target_point_missing:2
+Scene02,rgb,История с RISE,1.0,return,36,36,0,0.0,0.0,,,,,,,,,,no_identified_history:26; no_scale:10
+Scene02,rgb,История с прямыми координатами,1.0,all,81,79,5,0.06329113924050633,0.06172839506172839,0.4808826537661183,0.48234383277874376,0.525092979200732,0.019045800028834492,4252.906146098857,32.4375,34.140625,,,no_scale:37; no_identified_history:27; no_metric_initialization:8; target_point_missing:2
+Scene02,rgb,История с прямыми координатами,1.0,before,35,33,0,0.0,0.0,,,,,,,,,,no_scale:27; no_identified_history:6
+Scene02,rgb,История с прямыми координатами,1.0,gap,10,10,0,0.0,0.0,,,,,,,,,,no_metric_initialization:8; target_point_missing:2
+Scene02,rgb,История с прямыми координатами,1.0,return,36,36,5,0.1388888888888889,0.1388888888888889,0.4808826537661183,0.48234383277874376,0.525092979200732,,,,,3.1,3.1,no_identified_history:21; no_scale:10
+Scene02,rgb,История с RISE,2.0,all,81,79,0,0.0,0.0,,,,0.2623856000136584,308.7059655552118,32.34375,34.0625,,,no_scale:37; no_identified_history:22; no_metric_initialization:18; target_point_missing:2
+Scene02,rgb,История с RISE,2.0,before,35,33,0,0.0,0.0,,,,,,,,,,no_scale:27; no_identified_history:6
+Scene02,rgb,История с RISE,2.0,gap,20,20,0,0.0,0.0,,,,,,,,,,no_metric_initialization:18; target_point_missing:2
+Scene02,rgb,История с RISE,2.0,return,26,26,0,0.0,0.0,,,,,,,,,,no_identified_history:16; no_scale:10
+Scene02,rgb,История с прямыми координатами,2.0,all,81,79,0,0.0,0.0,,,,0.012472700036596507,6494.183277264392,32.43359375,34.0,,,no_scale:37; no_identified_history:22; no_metric_initialization:18; target_point_missing:2
+Scene02,rgb,История с прямыми координатами,2.0,before,35,33,0,0.0,0.0,,,,,,,,,,no_scale:27; no_identified_history:6
+Scene02,rgb,История с прямыми координатами,2.0,gap,20,20,0,0.0,0.0,,,,,,,,,,no_metric_initialization:18; target_point_missing:2
+Scene02,rgb,История с прямыми координатами,2.0,return,26,26,0,0.0,0.0,,,,,,,,,,no_identified_history:16; no_scale:10
+Scene18,annotated,История с RISE,0,all,81,81,0,0.0,0.0,,,,0.3100897000404075,261.2147387979832,32.04296875,34.0625,,,no_identified_history:60; no_scale:20; no_metric_initialization:1
+Scene18,annotated,История с прямыми координатами,0,all,81,81,1,0.012345679012345678,0.012345679012345678,0.514900292895482,0.514900292895482,0.514900292895482,0.035776900011114776,2264.0307006709863,32.13671875,34.3515625,,,no_identified_history:59; no_scale:20; no_metric_initialization:1
+Scene18,annotated,История с RISE,0.5,all,81,81,0,0.0,0.0,,,,0.3001259000157006,269.88673751836353,31.94140625,34.1015625,,,no_identified_history:45; no_scale:30; no_metric_initialization:6
+Scene18,annotated,История с RISE,0.5,before,35,35,0,0.0,0.0,,,,,,,,,,no_scale:20; no_identified_history:14; no_metric_initialization:1
+Scene18,annotated,История с RISE,0.5,gap,5,5,0,0.0,0.0,,,,,,,,,,no_metric_initialization:5
+Scene18,annotated,История с RISE,0.5,return,41,41,0,0.0,0.0,,,,,,,,,,no_identified_history:31; no_scale:10
+Scene18,annotated,История с прямыми координатами,0.5,all,81,81,0,0.0,0.0,,,,0.020938500005286187,3868.4719526016925,32.05078125,34.16796875,,,no_identified_history:45; no_scale:30; no_metric_initialization:6
+Scene18,annotated,История с прямыми координатами,0.5,before,35,35,0,0.0,0.0,,,,,,,,,,no_scale:20; no_identified_history:14; no_metric_initialization:1
+Scene18,annotated,История с прямыми координатами,0.5,gap,5,5,0,0.0,0.0,,,,,,,,,,no_metric_initialization:5
+Scene18,annotated,История с прямыми координатами,0.5,return,41,41,0,0.0,0.0,,,,,,,,,,no_identified_history:31; no_scale:10
+Scene18,annotated,История с RISE,1.0,all,81,81,0,0.0,0.0,,,,0.28629620000720024,282.9237691522377,31.94921875,34.03515625,,,no_identified_history:40; no_scale:30; no_metric_initialization:11
+Scene18,annotated,История с RISE,1.0,before,35,35,0,0.0,0.0,,,,,,,,,,no_scale:20; no_identified_history:14; no_metric_initialization:1
+Scene18,annotated,История с RISE,1.0,gap,10,10,0,0.0,0.0,,,,,,,,,,no_metric_initialization:10
+Scene18,annotated,История с RISE,1.0,return,36,36,0,0.0,0.0,,,,,,,,,,no_identified_history:26; no_scale:10
+Scene18,annotated,История с прямыми координатами,1.0,all,81,81,0,0.0,0.0,,,,0.01699089998146519,4767.257772593577,32.5078125,34.296875,,,no_identified_history:40; no_scale:30; no_metric_initialization:11
+Scene18,annotated,История с прямыми координатами,1.0,before,35,35,0,0.0,0.0,,,,,,,,,,no_scale:20; no_identified_history:14; no_metric_initialization:1
+Scene18,annotated,История с прямыми координатами,1.0,gap,10,10,0,0.0,0.0,,,,,,,,,,no_metric_initialization:10
+Scene18,annotated,История с прямыми координатами,1.0,return,36,36,0,0.0,0.0,,,,,,,,,,no_identified_history:26; no_scale:10
+Scene18,annotated,История с RISE,2.0,all,81,81,0,0.0,0.0,,,,0.2805044999695383,288.7654209069597,32.4765625,34.30078125,,,no_scale:30; no_identified_history:30; no_metric_initialization:21
+Scene18,annotated,История с RISE,2.0,before,35,35,0,0.0,0.0,,,,,,,,,,no_scale:20; no_identified_history:14; no_metric_initialization:1
+Scene18,annotated,История с RISE,2.0,gap,20,20,0,0.0,0.0,,,,,,,,,,no_metric_initialization:20
+Scene18,annotated,История с RISE,2.0,return,26,26,0,0.0,0.0,,,,,,,,,,no_identified_history:16; no_scale:10
+Scene18,annotated,История с прямыми координатами,2.0,all,81,81,0,0.0,0.0,,,,0.014106800023000687,5741.911692795821,32.29296875,34.20703125,,,no_scale:30; no_identified_history:30; no_metric_initialization:21
+Scene18,annotated,История с прямыми координатами,2.0,before,35,35,0,0.0,0.0,,,,,,,,,,no_scale:20; no_identified_history:14; no_metric_initialization:1
+Scene18,annotated,История с прямыми координатами,2.0,gap,20,20,0,0.0,0.0,,,,,,,,,,no_metric_initialization:20
+Scene18,annotated,История с прямыми координатами,2.0,return,26,26,0,0.0,0.0,,,,,,,,,,no_identified_history:16; no_scale:10
+Scene18,rgb,История с RISE,0,all,81,81,0,0.0,0.0,,,,0.30527980002807453,265.3303624823882,32.12109375,34.32421875,,,no_identified_history:57; no_scale:20; no_metric_initialization:4
+Scene18,rgb,История с прямыми координатами,0,all,81,81,0,0.0,0.0,,,,0.03362319996813312,2409.0508957139396,32.2890625,34.359375,,,no_identified_history:57; no_scale:20; no_metric_initialization:4
+Scene18,rgb,История с RISE,0.5,all,81,81,0,0.0,0.0,,,,0.2928884999710135,276.5557541795474,32.2109375,34.12109375,,,no_identified_history:42; no_scale:30; no_metric_initialization:9
+Scene18,rgb,История с RISE,0.5,before,35,35,0,0.0,0.0,,,,,,,,,,no_scale:20; no_identified_history:11; no_metric_initialization:4
+Scene18,rgb,История с RISE,0.5,gap,5,5,0,0.0,0.0,,,,,,,,,,no_metric_initialization:5
+Scene18,rgb,История с RISE,0.5,return,41,41,0,0.0,0.0,,,,,,,,,,no_identified_history:31; no_scale:10
+Scene18,rgb,История с прямыми координатами,0.5,all,81,81,0,0.0,0.0,,,,0.020483899977989495,3954.325108355181,32.15234375,34.171875,,,no_identified_history:42; no_scale:30; no_metric_initialization:9
+Scene18,rgb,История с прямыми координатами,0.5,before,35,35,0,0.0,0.0,,,,,,,,,,no_scale:20; no_identified_history:11; no_metric_initialization:4
+Scene18,rgb,История с прямыми координатами,0.5,gap,5,5,0,0.0,0.0,,,,,,,,,,no_metric_initialization:5
+Scene18,rgb,История с прямыми координатами,0.5,return,41,41,0,0.0,0.0,,,,,,,,,,no_identified_history:31; no_scale:10
+Scene18,rgb,История с RISE,1.0,all,81,81,0,0.0,0.0,,,,0.29229439998744056,277.1178647400718,32.33203125,34.1484375,,,no_identified_history:37; no_scale:30; no_metric_initialization:14
+Scene18,rgb,История с RISE,1.0,before,35,35,0,0.0,0.0,,,,,,,,,,no_scale:20; no_identified_history:11; no_metric_initialization:4
+Scene18,rgb,История с RISE,1.0,gap,10,10,0,0.0,0.0,,,,,,,,,,no_metric_initialization:10
+Scene18,rgb,История с RISE,1.0,return,36,36,0,0.0,0.0,,,,,,,,,,no_identified_history:26; no_scale:10
+Scene18,rgb,История с прямыми координатами,1.0,all,81,81,0,0.0,0.0,,,,0.018893800035584718,4287.120634676138,32.203125,34.29296875,,,no_identified_history:37; no_scale:30; no_metric_initialization:14
+Scene18,rgb,История с прямыми координатами,1.0,before,35,35,0,0.0,0.0,,,,,,,,,,no_scale:20; no_identified_history:11; no_metric_initialization:4
+Scene18,rgb,История с прямыми координатами,1.0,gap,10,10,0,0.0,0.0,,,,,,,,,,no_metric_initialization:10
+Scene18,rgb,История с прямыми координатами,1.0,return,36,36,0,0.0,0.0,,,,,,,,,,no_identified_history:26; no_scale:10
+Scene18,rgb,История с RISE,2.0,all,81,81,0,0.0,0.0,,,,0.28318480000598356,286.0323011626631,32.2578125,33.9375,,,no_scale:30; no_identified_history:27; no_metric_initialization:24
+Scene18,rgb,История с RISE,2.0,before,35,35,0,0.0,0.0,,,,,,,,,,no_scale:20; no_identified_history:11; no_metric_initialization:4
+Scene18,rgb,История с RISE,2.0,gap,20,20,0,0.0,0.0,,,,,,,,,,no_metric_initialization:20
+Scene18,rgb,История с RISE,2.0,return,26,26,0,0.0,0.0,,,,,,,,,,no_identified_history:16; no_scale:10
+Scene18,rgb,История с прямыми координатами,2.0,all,81,81,0,0.0,0.0,,,,0.01302620000205934,6218.237090417354,32.2265625,34.16796875,,,no_scale:30; no_identified_history:27; no_metric_initialization:24
+Scene18,rgb,История с прямыми координатами,2.0,before,35,35,0,0.0,0.0,,,,,,,,,,no_scale:20; no_identified_history:11; no_metric_initialization:4
+Scene18,rgb,История с прямыми координатами,2.0,gap,20,20,0,0.0,0.0,,,,,,,,,,no_metric_initialization:20
+Scene18,rgb,История с прямыми координатами,2.0,return,26,26,0,0.0,0.0,,,,,,,,,,no_identified_history:16; no_scale:10
+Scene20,annotated,История с RISE,0,all,81,81,0,0.0,0.0,,,,0.33832150005036965,239.4172406658774,32.32421875,34.546875,,,no_identified_history:71; no_scale:10
+Scene20,annotated,История с прямыми координатами,0,all,81,81,60,0.7407407407407407,0.7407407407407407,0.3470576895312474,0.3837760489423435,0.7003711310488576,0.06774019997101277,1195.7449200720005,32.296875,34.58203125,,,no_identified_history:11; no_scale:10
+Scene20,annotated,История с RISE,0.5,all,81,81,19,0.2345679012345679,0.2345679012345679,91.63015696152308,91.63524857737538,93.16157857262645,0.3121871000039391,259.45979189716024,32.3828125,34.11328125,,,no_identified_history:37; no_scale:20; no_metric_initialization:5
+Scene20,annotated,История с RISE,0.5,before,35,35,0,0.0,0.0,,,,,,,,,,no_identified_history:25; no_scale:10
+Scene20,annotated,История с RISE,0.5,gap,5,5,0,0.0,0.0,,,,,,,,,,no_metric_initialization:5
+Scene20,annotated,История с RISE,0.5,return,41,41,19,0.4634146341463415,0.4634146341463415,91.63015696152308,91.63524857737538,93.16157857262645,,,,,2.2,2.2,no_identified_history:12; no_scale:10
+Scene20,annotated,История с прямыми координатами,0.5,all,81,81,60,0.7407407407407407,0.7407407407407407,0.687745111988027,1.3081471338513058,5.865679197258684,0.035928099998272955,2254.50274308671,32.05859375,34.09765625,,,no_identified_history:11; no_scale:10
+Scene20,annotated,История с прямыми координатами,0.5,before,35,35,14,0.4,0.4,0.16103017053963445,0.23928910725948352,0.7003711310488576,,,,,,,no_identified_history:11; no_scale:10
+Scene20,annotated,История с прямыми координатами,0.5,gap,5,5,5,1.0,1.0,0.14789762521774782,0.15009934113635243,0.17720603305873084,,,,,,,
+Scene20,annotated,История с прямыми координатами,0.5,return,41,41,41,1.0,1.0,0.9334340537960489,1.5754260476115642,5.865679197258684,,,,,0.0,2.0,
+Scene20,annotated,История с RISE,1.0,all,81,81,0,0.0,0.0,,,,0.2971364000113681,272.60207768856674,32.203125,34.125,,,no_identified_history:51; no_scale:20; no_metric_initialization:10
+Scene20,annotated,История с RISE,1.0,before,35,35,0,0.0,0.0,,,,,,,,,,no_identified_history:25; no_scale:10
+Scene20,annotated,История с RISE,1.0,gap,10,10,0,0.0,0.0,,,,,,,,,,no_metric_initialization:10
+Scene20,annotated,История с RISE,1.0,return,36,36,0,0.0,0.0,,,,,,,,,,no_identified_history:26; no_scale:10
+Scene20,annotated,История с прямыми координатами,1.0,all,81,81,60,0.7407407407407407,0.7407407407407407,0.6705687882849934,1.1539441455648813,3.8426406725449294,0.03105620003771037,2608.1748540273684,32.3046875,34.28125,,,no_identified_history:11; no_scale:10
+Scene20,annotated,История с прямыми координатами,1.0,before,35,35,14,0.4,0.4,0.16103017053963445,0.23928910725948352,0.7003711310488576,,,,,,,no_identified_history:11; no_scale:10
+Scene20,annotated,История с прямыми координатами,1.0,gap,10,10,10,1.0,1.0,0.11047994659958142,0.12314344693219866,0.17720603305873084,,,,,,,
+Scene20,annotated,История с прямыми координатами,1.0,return,36,36,36,1.0,1.0,1.0243029289874697,1.4808213984122485,3.8426406725449294,,,,,0.0,2.0,
+Scene20,annotated,История с RISE,2.0,all,81,81,0,0.0,0.0,,,,0.2892522999900393,280.03234547413905,31.92578125,34.0390625,,,no_identified_history:41; no_scale:20; no_metric_initialization:20
+Scene20,annotated,История с RISE,2.0,before,35,35,0,0.0,0.0,,,,,,,,,,no_identified_history:25; no_scale:10
+Scene20,annotated,История с RISE,2.0,gap,20,20,0,0.0,0.0,,,,,,,,,,no_metric_initialization:20
+Scene20,annotated,История с RISE,2.0,return,26,26,0,0.0,0.0,,,,,,,,,,no_identified_history:16; no_scale:10
+Scene20,annotated,История с прямыми координатами,2.0,all,81,81,60,0.7407407407407407,0.7407407407407407,1.5283576409944748,2.5404045010162424,6.88411700996787,0.02435619995230809,3325.6419375192445,32.4296875,34.33203125,,,no_identified_history:11; no_scale:10
+Scene20,annotated,История с прямыми координатами,2.0,before,35,35,14,0.4,0.4,0.16103017053963445,0.23928910725948352,0.7003711310488576,,,,,,,no_identified_history:11; no_scale:10
+Scene20,annotated,История с прямыми координатами,2.0,gap,20,20,20,1.0,1.0,0.33654516776452625,0.493566800916408,1.2870949845837494,,,,,,,
+Scene20,annotated,История с прямыми координатами,2.0,return,26,26,26,1.0,1.0,3.1813897198778114,3.8307737123284564,6.88411700996787,,,,,0.0,2.0,
+Scene20,rgb,История с RISE,0,all,81,81,28,0.345679012345679,0.345679012345679,32.53283056141441,32.610118092665594,36.50246420017081,0.23485120001714677,344.8992383010438,32.09765625,34.1953125,,,no_scale:22; target_point_missing:21; no_identified_history:10
+Scene20,rgb,История с прямыми координатами,0,all,81,81,28,0.345679012345679,0.345679012345679,26.051230256835886,26.61778825237585,32.22608167484829,0.03160149999894202,2563.1694698894607,32.1953125,34.25390625,,,no_scale:22; target_point_missing:21; no_identified_history:10
+Scene20,rgb,История с RISE,0.5,all,81,81,21,0.25925925925925924,0.25925925925925924,98.40382292481296,98.61510879531468,114.48033844920485,0.2247376999584958,360.4201698912063,32.21484375,34.48828125,,,no_scale:24; target_point_missing:21; no_identified_history:10; no_metric_initialization:5
+Scene20,rgb,История с RISE,0.5,before,35,35,0,0.0,0.0,,,,,,,,,,target_point_missing:21; no_scale:14
+Scene20,rgb,История с RISE,0.5,gap,5,5,0,0.0,0.0,,,,,,,,,,no_metric_initialization:5
+Scene20,rgb,История с RISE,0.5,return,41,41,21,0.5121951219512195,0.5121951219512195,98.40382292481296,98.61510879531468,114.48033844920485,,,,,2.0,2.0,no_scale:10; no_identified_history:10
+Scene20,rgb,История с прямыми координатами,0.5,all,81,81,21,0.25925925925925924,0.25925925925925924,41.4599752645038,42.325116519702476,49.91393807538252,0.024159900029189885,3352.662879487753,32.40625,34.45703125,,,no_scale:24; target_point_missing:21; no_identified_history:10; no_metric_initialization:5
+Scene20,rgb,История с прямыми координатами,0.5,before,35,35,0,0.0,0.0,,,,,,,,,,target_point_missing:21; no_scale:14
+Scene20,rgb,История с прямыми координатами,0.5,gap,5,5,0,0.0,0.0,,,,,,,,,,no_metric_initialization:5
+Scene20,rgb,История с прямыми координатами,0.5,return,41,41,21,0.5121951219512195,0.5121951219512195,41.4599752645038,42.325116519702476,49.91393807538252,,,,,2.0,2.0,no_scale:10; no_identified_history:10
+Scene20,rgb,История с RISE,1.0,all,81,81,15,0.18518518518518517,0.18518518518518517,109.866097159864,110.29742371886717,122.40058435467286,0.22460670000873506,360.6303818935493,32.37890625,34.265625,,,no_scale:24; target_point_missing:21; no_identified_history:11; no_metric_initialization:10
+Scene20,rgb,История с RISE,1.0,before,35,35,0,0.0,0.0,,,,,,,,,,target_point_missing:21; no_scale:14
+Scene20,rgb,История с RISE,1.0,gap,10,10,0,0.0,0.0,,,,,,,,,,no_metric_initialization:10
+Scene20,rgb,История с RISE,1.0,return,36,36,15,0.4166666666666667,0.4166666666666667,109.866097159864,110.29742371886717,122.40058435467286,,,,,2.1,2.1,no_identified_history:11; no_scale:10
+Scene20,rgb,История с прямыми координатами,1.0,all,81,81,16,0.19753086419753085,0.19753086419753085,29.056528541417084,30.64364520743831,47.093922277360576,0.02077350002946332,3899.1984925562215,32.1015625,34.08984375,,,no_scale:24; target_point_missing:21; no_metric_initialization:10; no_identified_history:10
+Scene20,rgb,История с прямыми координатами,1.0,before,35,35,0,0.0,0.0,,,,,,,,,,target_point_missing:21; no_scale:14
+Scene20,rgb,История с прямыми координатами,1.0,gap,10,10,0,0.0,0.0,,,,,,,,,,no_metric_initialization:10
+Scene20,rgb,История с прямыми координатами,1.0,return,36,36,16,0.4444444444444444,0.4444444444444444,29.056528541417084,30.64364520743831,47.093922277360576,,,,,2.0,2.0,no_scale:10; no_identified_history:10
+Scene20,rgb,История с RISE,2.0,all,81,81,0,0.0,0.0,,,,0.20380449999356642,397.4397032575677,32.26171875,34.0,,,no_scale:24; target_point_missing:21; no_metric_initialization:20; no_identified_history:16
+Scene20,rgb,История с RISE,2.0,before,35,35,0,0.0,0.0,,,,,,,,,,target_point_missing:21; no_scale:14
+Scene20,rgb,История с RISE,2.0,gap,20,20,0,0.0,0.0,,,,,,,,,,no_metric_initialization:20
+Scene20,rgb,История с RISE,2.0,return,26,26,0,0.0,0.0,,,,,,,,,,no_identified_history:16; no_scale:10
+Scene20,rgb,История с прямыми координатами,2.0,all,81,81,0,0.0,0.0,,,,0.01137869997182861,7118.563649673499,32.25,34.1640625,,,no_scale:24; target_point_missing:21; no_metric_initialization:20; no_identified_history:16
+Scene20,rgb,История с прямыми координатами,2.0,before,35,35,0,0.0,0.0,,,,,,,,,,target_point_missing:21; no_scale:14
+Scene20,rgb,История с прямыми координатами,2.0,gap,20,20,0,0.0,0.0,,,,,,,,,,no_metric_initialization:20
+Scene20,rgb,История с прямыми координатами,2.0,return,26,26,0,0.0,0.0,,,,,,,,,,no_identified_history:16; no_scale:10

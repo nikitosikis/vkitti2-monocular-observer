@@ -1,0 +1,11 @@
+{
+  "previous_history_runs_identical": 24,
+  "independently_checked_metric_rows": 312,
+  "same_inputs_and_masks": true,
+  "identical_prefixes": true,
+  "scene18_replay_fit_attempts": {
+    "annotated": 39,
+    "rgb": 37
+  },
+  "direct_runs_without_rise": true
+}

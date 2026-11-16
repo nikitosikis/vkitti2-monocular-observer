@@ -81,7 +81,7 @@ def write_video(seq, a, rgb, output, cfg, w, h):
         writer.release()
 
 
-def summarize(path, scene, mode, method, gap, fps):
+def summarize(path, scene, mode, method, gap, fps, *, method_label=None):
     with path.open(encoding='utf-8',newline='') as stream:
         rows = list(csv.DictReader(stream))
     profile = json.loads(path.with_suffix('.json').read_text(encoding='utf-8'))
@@ -89,7 +89,7 @@ def summarize(path, scene, mode, method, gap, fps):
         eligible = [r for r in group if r['annotated_target_visible']=='True']
         good = [r for r in eligible if r['valid']=='True']
         errors = [float(r['error_m']) for r in good]
-        return dict(scene=scene, coordinates=mode, method=METHODS[method], gap_s=gap, phase=name,
+        return dict(scene=scene, coordinates=mode, method=method_label or METHODS[method], gap_s=gap, phase=name,
                     frames=len(group), reference_frames=len(eligible), estimates=len(good),
                     answer_fraction=len(good)/len(eligible) if eligible else None,
                     all_frame_answer_fraction=sum(r['valid']=='True' for r in group)/len(group),

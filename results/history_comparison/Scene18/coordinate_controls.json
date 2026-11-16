@@ -1,0 +1,127 @@
+{
+  "target_annotated_support_annotated": {
+    "fit_attempts": 36,
+    "reasons": {
+      "history_indistinguishable_from_noise": 27,
+      "accepted": 9
+    },
+    "attempts_before_gap": 0,
+    "accepted_before_gap": 0,
+    "missing_frames": [
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "negative_candidate_scale": 0,
+    "nonpositive_candidate_depth": 0,
+    "max_angular_error_deg": 0.0,
+    "max_distance_norm_error_m": 2.832631977867095e-07,
+    "accepted_frames": [
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136
+    ],
+    "mae_m": 0.003054755422364824,
+    "rmse_m": 0.00364711170720261
+  },
+  "target_annotated_support_rgb": {
+    "fit_attempts": 36,
+    "reasons": {
+      "history_indistinguishable_from_noise": 26,
+      "ambiguous_candidate": 2,
+      "accepted": 8
+    },
+    "attempts_before_gap": 0,
+    "accepted_before_gap": 0,
+    "missing_frames": [
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "negative_candidate_scale": 0,
+    "nonpositive_candidate_depth": 0,
+    "max_angular_error_deg": 0.0,
+    "max_distance_norm_error_m": 2.832631977867095e-07,
+    "accepted_frames": [
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136
+    ],
+    "mae_m": 2.393808046327797,
+    "rmse_m": 2.4114891053766008
+  },
+  "target_rgb_support_annotated": {
+    "fit_attempts": 36,
+    "reasons": {
+      "history_indistinguishable_from_noise": 30,
+      "accepted": 6
+    },
+    "attempts_before_gap": 0,
+    "accepted_before_gap": 0,
+    "missing_frames": [
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "negative_candidate_scale": 0,
+    "nonpositive_candidate_depth": 0,
+    "max_angular_error_deg": 0.0,
+    "max_distance_norm_error_m": 2.832631977867095e-07,
+    "accepted_frames": [
+      131,
+      132,
+      133,
+      134,
+      135,
+      136
+    ],
+    "mae_m": 1.0102769558789126,
+    "rmse_m": 1.011531505305683
+  },
+  "target_rgb_support_rgb": {
+    "fit_attempts": 36,
+    "reasons": {
+      "history_indistinguishable_from_noise": 29,
+      "ambiguous_candidate": 3,
+      "accepted": 4
+    },
+    "attempts_before_gap": 0,
+    "accepted_before_gap": 0,
+    "missing_frames": [
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "negative_candidate_scale": 0,
+    "nonpositive_candidate_depth": 0,
+    "max_angular_error_deg": 0.0,
+    "max_distance_norm_error_m": 2.832631977867095e-07,
+    "accepted_frames": [
+      133,
+      134,
+      135,
+      136
+    ],
+    "mae_m": 2.3259704699858643,
+    "rmse_m": 2.330271111924586
+  }
+}

@@ -123,6 +123,7 @@ class IntegralScaleMemory:
             depth_relative_sensitivity=depth_std/max(abs(point[2]),1e-12),
             integral_fit_residual=float(np.sqrt(np.mean(residual**2))),fit_reason="accepted")
         depths=np.array([(r["R"]@(estimate[:3]+scale*r["delta"]-r["V"]))[2] for r in h])
+        diagnostics.update(candidate_scale_s=scale,candidate_min_z_m=float(np.min(depths)))
         if scale<=0 or np.min(depths)<=0:
             diagnostics["fit_reason"]="nonphysical_candidate"
         elif excitation<self.p["min_history_excitation_ratio"]:
@@ -132,6 +133,16 @@ class IntegralScaleMemory:
         if diagnostics["fit_reason"]!="accepted":
             return None,diagnostics
         return estimate,diagnostics
+
+    def _integrate(self, measurement):
+        """Advance rotation and signed object displacement between observations."""
+        dt=measurement.time-self.previous.time
+        if dt<=0:
+            raise ValueError("Measurements must arrive in increasing time order.")
+        new_R=rotation_at(self.previous.omega,dt)@self.R
+        # Integrate velocity in a fixed frame because the camera rotates.
+        self.V+=dt/2*(self.R.T@self.previous.target_velocity+new_R.T@measurement.target_velocity)
+        self.R=new_R
 
     def update(self, measurement, coordinate_estimate):
         """Один причинный шаг: поворот/интеграл -> история -> fit -> глубина.
@@ -146,14 +157,7 @@ class IntegralScaleMemory:
             scale_relative_sensitivity=math.nan,depth_relative_sensitivity=math.nan,
             integral_fit_residual=math.nan)
         if self.previous is not None:
-            dt=measurement.time-self.previous.time
-            if dt<=0:
-                raise ValueError("Measurements must arrive in increasing time order.")
-            new_R=rotation_at(self.previous.omega,dt)@self.R
-            # Скорость объекта задана в системе камеры; сначала переводим
-            # её в невращающуюся систему и только затем интегрируем.
-            self.V+=dt/2*(self.R.T@self.previous.target_velocity+new_R.T@measurement.target_velocity)
-            self.R=new_R
+            self._integrate(measurement)
         self.previous=measurement
         q=np.asarray(coordinate_estimate,dtype=float).copy()
         if measurement.time<self.p["start_update_s"]:
