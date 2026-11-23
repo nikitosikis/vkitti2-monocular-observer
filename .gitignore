@@ -1,11 +1,13 @@
 data/
 results_validation/
+results/final_replay/
 .venv/
 .cache/
 __pycache__/
 *.py[cod]
 *.mp4
 !results/Scene02/tracking.mp4
+!results/final/tracking.mp4
 *.npy
 **/metric_depth_*/
 !results/**/reference.npz

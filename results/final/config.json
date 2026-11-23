@@ -1,0 +1,47 @@
+{
+  "fps": 10,
+  "camera": 0,
+  "clip_frames": 81,
+  "search_stride": 4,
+  "min_vehicle_pixels": 220,
+  "min_speed_m_s": 1.0,
+  "min_target_visibility": 0.95,
+  "min_target_border_px": 20,
+  "min_support_visibility": 0.85,
+  "background_points": 4,
+  "gap_at_s": 3.5,
+  "gap_durations_s": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "integration_step_s": 0.002,
+  "gains": {
+    "k": 5.0,
+    "alpha": 5.0,
+    "gamma": 1e-05
+  },
+  "initial_g": 1.0,
+  "max_condition": 1000000000000.0,
+  "static_depth_scale": 0.5,
+  "tracker_sigma_px": 0.5,
+  "lk_roundtrip_max_px": 1.0,
+  "velocity_fit": {
+    "window_s": 2.0,
+    "min_span_s": 1.0,
+    "min_records": 8
+  },
+  "integral_memory": {
+    "start_update_s": 1.0,
+    "min_records": 11,
+    "min_time_span_s": 1.0,
+    "max_records": 77,
+    "refit_stride": 1,
+    "weight_iterations": 3,
+    "huber_cutoff": 2.5,
+    "angular_noise_floor": 1e-06,
+    "max_normalized_condition": 100000000.0,
+    "max_relative_sensitivity": 0.25,
+    "min_history_excitation_ratio": 3.0
+  }
+}
