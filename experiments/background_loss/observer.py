@@ -16,7 +16,7 @@ import math
 
 import numpy as np
 
-from experiments.a0.model import Measurement, RiseObserver, rotation_at, rotation_terms
+from experiments.a0.model import Measurement, RiseObserver, rk4_step, rotation_at, rotation_terms
 from experiments.scale_memory_noise_fix.integral_memory import IntegralScaleMemory
 
 
@@ -83,7 +83,41 @@ class VisibilityAwareRise(RiseObserver):
             self.measurement = frame.as_a0()
         else:
             self.measurement = None
+        self.previous_frame = previous
         self.frame = frame
+
+    def advance_elapsed(self, maximum_step):
+        """Прошедший интервал интегрируется до выдачи глубины текущего кадра.
+
+        В VKITTI omega[i] и target_velocity[i] относятся к (t[i-1], t[i]].
+        После bind кадра i выражение y[i]+(t-t[i])*slope интерполирует
+        координаты между двумя уже полученными кадрами. Уравнения RISE
+        при этом совпадают с (12-13), (26-27) статьи.
+
+        У вернувшегося фона ещё нет измерений на интервале потери.
+        Его новые состояния должны оставаться замороженными на всём
+        этом интервале, включая последнюю стадию RK4 в момент t[i].
+        """
+        previous = self.previous_frame
+        if previous is None:
+            return
+        duration = self.frame.time - previous.time
+        count = max(1, math.ceil(duration / maximum_step - 1e-10))
+        step = duration / count
+        background_active = (previous.static_state is not None
+                             and self.frame.static_state is not None)
+
+        def rhs(time, state):
+            derivative = self.rhs(time, state)
+            if not background_active:
+                derivative[:3] = 0.
+                derivative[5:8] = 0.
+            return derivative
+
+        for index in range(count):
+            self.state = rk4_step(rhs, previous.time + index * step, self.state, step)
+        if not np.all(np.isfinite(self.state)):
+            raise FloatingPointError("RISE state became non-finite.")
 
     def rhs(self, time, state):
         y = self.y+(time-self.frame.time)*self.slope

@@ -1,0 +1,24 @@
+{
+  "algebra": {
+    "cases": 100,
+    "maximum_absolute_error": 1.4210854715202004e-14
+  },
+  "elapsed_interval": {
+    "analytic_g_error": 1.940750983531192e-09,
+    "returned_background_unchanged": true
+  },
+  "integration_step_2ms_vs_1ms": {
+    "Scene02": {
+      "valid_mask_equal": true,
+      "maximum_depth_change_m": 4.120975190602394e-05
+    },
+    "Scene18": {
+      "valid_mask_equal": true,
+      "maximum_depth_change_m": 1.958665384549363e-05
+    },
+    "Scene20": {
+      "valid_mask_equal": true,
+      "maximum_depth_change_m": 3.029369192653064e-05
+    }
+  }
+}

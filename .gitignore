@@ -1,6 +1,8 @@
 data/
 results_validation/
 results/final_replay/
+results/legacy_verification/
+results/revised_verification/
 .venv/
 .cache/
 __pycache__/

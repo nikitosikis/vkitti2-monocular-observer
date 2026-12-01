@@ -183,15 +183,16 @@ def summarize(rows, seconds, scene, fps, gap_start):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--config", type=Path, default=ROOT / "config.json")
     parser.add_argument("--data", type=Path, default=ROOT / "data")
     parser.add_argument("--measurements", type=Path, default=ROOT / "results")
     parser.add_argument("--features", type=Path, default=ROOT / "results" / "final" / "inputs")
-    parser.add_argument("--output", type=Path, default=ROOT / "results" / "final_replay")
+    parser.add_argument("--output", type=Path, default=ROOT / "results" / "revised")
     parser.add_argument("--scenes", nargs="+", choices=SCENES, default=SCENES)
     parser.add_argument("--compute", type=Path, nargs=4,
                         metavar=("COTRACKER_SOURCE", "COTRACKER_WEIGHTS", "UNIDEPTH_SOURCE", "UNIDEPTH_WEIGHTS"))
     args = parser.parse_args()
-    cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+    cfg = json.loads(args.config.read_text(encoding="utf-8"))
     durations = [0, *cfg["gap_durations_s"]]
     args.output.mkdir(parents=True, exist_ok=True)
     cv2.setNumThreads(1)

@@ -66,6 +66,13 @@ def run(data, method, mode, gap_s, cfg, *, fit_trace=False):
     focus = data['k'][0, :2]
     use_history = method in HISTORY_METHODS
     use_rise = method != 'history_direct'
+    # Старые конфигурации воспроизводят опубликованный прежний цикл.
+    # Исправленная конфигурация выдаёт глубину после интегрирования по
+    # уже прошедшему интервалу между предыдущим и текущим кадрами.
+    input_timing = cfg.get('observer_input_timing', 'forward_extrapolation')
+    if input_timing not in ('forward_extrapolation', 'elapsed_linear'):
+        raise ValueError(f'Unknown observer_input_timing: {input_timing}')
+    elapsed_input = input_timing == 'elapsed_linear' and not use_history
     aid = (BackgroundLossObserver(cfg['integral_memory'], cfg['velocity_fit'], focus, sigma)
            if use_history else LastA0Bridge() if method == 'forecast' else None)
     gap_start = round(cfg['gap_at_s']*fps)
@@ -103,6 +110,8 @@ def run(data, method, mode, gap_s, cfg, *, fit_trace=False):
                     rise = VisibilityAwareRise(frame, cfg['gains'], cfg['initial_g'], cfg['max_condition'])
                 else:
                     rise.bind(frame)
+                    if elapsed_input:
+                        rise.advance_elapsed(dt)
             if use_history:
                 # When the background is missing, update only needs the
                 # target ray and motion inputs to advance the same predictor.
@@ -114,7 +123,7 @@ def run(data, method, mode, gap_s, cfg, *, fit_trace=False):
                 answer = rise.recover()
                 if method == 'forecast':
                     answer = aid.update(frame, answer)
-            if use_rise and i+1 < len(measured):
+            if use_rise and not elapsed_input and i+1 < len(measured):
                 for substep in range(stride):
                     rise.advance(t+substep*dt, dt)
         z = float(data['target_z'][i])

@@ -29,7 +29,7 @@ Python 3.12. Команды выполняются из корня репози�
 
 ```shell
 python -m pip install -r requirements.txt
-python run_final.py
+python run_final.py --config results/final/config.json --output results/final_replay
 python validate_final.py results/final_replay --reference results/final
 python report_final.py results/final_replay
 ```
@@ -52,7 +52,7 @@ python -m pip install -r requirements-final-gpu.txt
 - [Исходники UniDepthV2](https://github.com/lpiccinelli-eth/UniDepth/tree/8d8cfe4c7ee15297099983607febf0d4f32eb3d6) · [веса и конфигурация](https://huggingface.co/lpiccinelli/unidepth-v2-vits14/tree/038c238f06c87b6c2f5b3749fd51fbf442b1f218). В папке весов нужны `config.json` и `model.safetensors`. SHA-256 модели `93705cb3295dd7476b44911b8a55f5215bf74e8d5eccd27cecdb1b338270a648`.
 
 ```shell
-python run_final.py --compute /path/co-tracker /path/scaled_online.pth /path/UniDepth /path/unidepth_weights --features results/fresh_inputs --output results/final_replay
+python run_final.py --config results/final/config.json --compute /path/co-tracker /path/scaled_online.pth /path/UniDepth /path/unidepth_weights --features results/fresh_inputs --output results/final_replay
 python validate_final.py results/final_replay
 python report_final.py results/final_replay
 python video_final.py --features results/fresh_inputs/Scene02.npz --output results/final_replay/tracking.mp4

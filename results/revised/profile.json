@@ -1,0 +1,20 @@
+{
+  "Scene02": {
+    "seconds": 5.402723099803552,
+    "initial_rss_mib": 41.6015625,
+    "peak_rss_mib": 45.4453125,
+    "rss_interval_s": 0.005
+  },
+  "Scene18": {
+    "seconds": 5.708553700009361,
+    "initial_rss_mib": 45.4609375,
+    "peak_rss_mib": 47.09375,
+    "rss_interval_s": 0.005
+  },
+  "Scene20": {
+    "seconds": 5.840200999984518,
+    "initial_rss_mib": 47.0859375,
+    "peak_rss_mib": 48.7109375,
+    "rss_interval_s": 0.005
+  }
+}
