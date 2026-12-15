@@ -30,14 +30,19 @@ def target_motion(data, cfg, pixels, depth, timing, start, end, scale):
     return result
 
 
-def fit_point(ray, rotations, offsets, focal, prior, sigma):
+def fit_point(ray, rotations, offsets, focal, prior, sigma, *, diagnostics=None):
     """Fit the point at the newest frame. Row weights approximate pixel noise."""
+    def reject(reason):
+        if diagnostics is not None:
+            diagnostics["status"] = reason
+        return None
+
     P = rotations[:, :2] - ray[:, :2, None] * rotations[:, 2:3]
     A = (P * focal[:, :, None]).reshape(-1, 3)
     b = -np.einsum("tij,tj->ti", P, offsets).ravel() * focal.ravel()
     candidate, _, rank, _ = np.linalg.lstsq(A, b, rcond=None)
     if rank < 3 and prior is None:
-        return None
+        return reject("insufficient_rank")
     if prior is not None:
         direction = rotations[-1].T @ ray[-1]
         direction /= np.linalg.norm(direction)
@@ -59,20 +64,29 @@ def fit_point(ray, rotations, offsets, focal, prior, sigma):
         candidate = np.linalg.lstsq(system, rhs, rcond=None)[0]
     z = np.einsum("ti,ti->t", rotations[:, 2], candidate + offsets)
     if not np.all(np.isfinite(z) & (z > .3)):
-        return None
+        return reject("invalid_depth")
     if prior is None:
         # Refuse a first solution whose depth is very sensitive to a
         # plausible coordinate error.
         _, singular, vt = np.linalg.svd(system, full_matrices=False)
         if min(singular) < 1e-9:
-            return None
+            return reject("singular")
         error = np.linalg.norm((vt @ rotations[-1, 2]) / singular)
         if error > .25 * z[-1]:
-            return None
+            return reject("sensitivity")
+    if diagnostics is not None:
+        diagnostics["status"] = "accepted"
     return candidate
 
 
-def run_history(data, pixels, cfg, gap, scale, resets, metric, available, metric_ready):
+def run_history(data, pixels, cfg, gap, scale, resets, metric, available, metric_ready,
+                *, use_return_prior=True, snapshot=None, refit_log=None):
+    """Сохранённая серия использует prior. Для парной проверки можно снять
+    эту привязку на всех повторных оценках после возврата фона.
+
+    snapshot получает копию состояния перед паузой для сравнения прогнозов.
+    Переданные через него массивы не участвуют в дальнейших обновлениях.
+    """
     fps = cfg["fps"]
     t = np.arange(len(pixels)) / fps
     start = round(cfg["gap_at_s"] * fps)
@@ -123,9 +137,19 @@ def run_history(data, pixels, cfg, gap, scale, resets, metric, available, metric
                 indices.append(i)
                 chosen = np.array([j for j in indices if t[j] >= t[i] - 2.4 - 1e-9])
                 if len(chosen) >= 8 and t[i] - t[chosen[0]] >= .7 - 1e-9:
-                    prior = point if gap and i >= end else None
+                    # Без prior заново решаем задачу по лучам. Если геометрия
+                    # недостаточна, fit_point откажется от решения и уже
+                    # перенесённое состояние останется доступно для прогноза.
+                    prior = point if use_return_prior and gap and i >= end else None
                     offsets = B[chosen] - B[i] + V[chosen] - V[i]
-                    estimate = fit_point(ray[chosen], R[chosen], offsets, data["k"][chosen, :2], prior, sigma)
+                    event = None
+                    if refit_log is not None and gap and i >= end:
+                        event = dict(frame=int(data["frames"][i]), time_s=t[i], count=len(chosen),
+                                     first_s=t[chosen[0]], ready_s=max(t[i], float(available[chosen].max())),
+                                     incoming_m=R[i, 2] @ point if point is not None else np.nan)
+                        refit_log.append(event)
+                    estimate = fit_point(ray[chosen], R[chosen], offsets, data["k"][chosen, :2],
+                                         prior, sigma, diagnostics=event)
                     if estimate is not None:
                         point, source = estimate, "history_fit"
                         state_ready = max(t[i], float(available[chosen].max()))
@@ -147,6 +171,9 @@ def run_history(data, pixels, cfg, gap, scale, resets, metric, available, metric
                         point = candidate + B[i] - B[0] + V[i] - V[0]
                         source = "metric_initialization"
                         state_ready = max(t[i], float(metric_ready[0]), float(available[eligible].max()))
+        if snapshot is not None and gap and i == start - 1 and point is not None:
+            snapshot.update(point=point.copy(), velocity=camera_velocity.copy(),
+                            ready_s=max(t[i], state_ready))
         z = R[i, 2] @ point if point is not None else np.nan
         yield (float(z) if np.isfinite(z) and z > 0 else np.nan,
                source if np.isfinite(z) and z > 0 else "no_valid_depth", max(t[i], state_ready))

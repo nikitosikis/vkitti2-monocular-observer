@@ -112,7 +112,8 @@ def method_rows(data, cfg, raw, mode, gap, method, measurement_ready, network_re
     return rows
 
 
-def cases(data, packed, cfg, durations):
+def prepared_cases(data, packed, cfg, durations):
+    """Общие входы, включая маски по времени готовности и скорость в паузе."""
     fps = cfg["fps"]
     t = np.arange(len(data["frames"])) / fps
     start = round(cfg["gap_at_s"] * fps)
@@ -149,11 +150,17 @@ def cases(data, packed, cfg, durations):
                 if v is None:
                     raise ValueError("No reliable RGB velocity in a required benchmark clip.")
                 inputs["target_velocity"] = v
-            for method in METHODS:
-                before = perf_counter()
-                rows = method_rows(inputs, cfg, pixels, mode, gap, method, ready, metric_ready, metric, scale, resets)
-                seconds = perf_counter() - before
-                yield rows, seconds
+            yield inputs, pixels, mode, gap, ready, metric_ready, metric, scale, resets
+
+
+def cases(data, packed, cfg, durations):
+    for inputs, pixels, mode, gap, ready, metric_ready, metric, scale, resets in prepared_cases(
+            data, packed, cfg, durations):
+        for method in METHODS:
+            before = perf_counter()
+            rows = method_rows(inputs, cfg, pixels, mode, gap, method, ready, metric_ready, metric, scale, resets)
+            seconds = perf_counter() - before
+            yield rows, seconds
 
 
 def summarize(rows, seconds, scene, fps, gap_start):
